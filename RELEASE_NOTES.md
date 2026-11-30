@@ -16,8 +16,8 @@
 | **`LocalKnowledgeAI_v1.0_Portable.zip`** | Windows 绿色便携版 | **推荐极客 / 便携党**：解压后双击 `LocalKnowledgeAI.exe` 直接运行，免安装无残留 |
 
 > 🚀 **国内高速镜像下载**（如 GitHub 下载较慢）：
-> - 安装版：https://osstest.yoximi.com/soft/knowledge/AI_Knowledge_Studio_Setup_v1.0.exe
-> - 绿色版：https://osstest.yoximi.com/soft/knowledge/LocalKnowledgeAI_v1.0_Portable.zip
+> - 安装版：https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/AI_Knowledge_Studio_Setup_v1.0.exe
+> - 绿色版：https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/LocalKnowledgeAI_v1.0_Portable.zip
 
 ---
 
