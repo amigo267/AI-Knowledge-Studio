@@ -1,15 +1,9 @@
-name: Publish GitHub Release
+name: Publish GitHub Release (Legacy Manual Only)
 
+# 注意：已改由主项目 scripts/build/publish_github_release.bat 通过 gh release 一键发布
+# Windows + macOS 全平台安装包与完整 SHA256SUMS.txt。
+# 此工作流已关闭 push / tag 自动触发，防止覆盖新发布的 Win/Mac 成品附件与校验文件。
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "dist_installer/**"
-      - "dist_releases/**"
-      - "RELEASE_NOTES.md"
-    tags:
-      - "v*"
   workflow_dispatch:
     inputs:
       tag:
