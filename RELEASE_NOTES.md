@@ -1,4 +1,4 @@
-## ⚡ AI Knowledge Studio v1.1.0（新增 macOS 原生支持！）
+## ⚡ AI Knowledge Studio v1.1.1（Windows & macOS 双平台原生桌面版）
 
 面向个人知识工作者、研发与运维工程师、备考学子与小微团队打造的**零配置、纯本地、轻量级 Windows & macOS 双平台 AI 知识库桌面工作台**。
 
@@ -14,12 +14,12 @@
 | :--- | :--- | :--- | :--- |
 | **Windows (x64)** | **`AI_Knowledge_Studio_Setup_v1.0.exe`** | [点此高速下载](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/AI_Knowledge_Studio_Setup_v1.0.exe) | **⭐ 推荐 Windows 大众用户**：标准安装向导，自动创建桌面快捷方式 |
 | **Windows (x64)** | **`LocalKnowledgeAI_v1.0_Portable.zip`** | [点此高速下载](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/LocalKnowledgeAI_v1.0_Portable.zip) | **Windows 绿色便携版**：解压双击 `LocalKnowledgeAI.exe` 直接运行，免安装 |
-| **macOS (M1–M4)** | **`LocalKnowledgeAI-macOS-arm64-v1.1.0.dmg`** | [点此高速下载](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/LocalKnowledgeAI-macOS-arm64-v1.1.0.dmg) | **⭐ 推荐所有 Mac (Apple Silicon) 用户**：拖入 Applications 即用，内置原生桌面窗口 |
+| **macOS (M1–M4)** | **`LocalKnowledgeAI-macOS-arm64-v1.1.1.dmg`** | [点此高速下载](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/LocalKnowledgeAI-macOS-arm64-v1.1.1.dmg) | **⭐ 推荐所有 Mac (Apple Silicon) 用户**：拖入 Applications 即用，内置原生桌面窗口 |
 
 <details>
 <summary>⚙️ 进阶 / 极客选项：macOS 无界面本地 Web 服务版 & 校验文件（普通 Mac 用户请直接下载上方 .dmg）</summary>
 
-- **macOS 绿色 Web 服务版 (`LocalKnowledgeAI-macOS-arm64-v1.1.0-WebService.zip`)**：[阿里云 OSS 直链](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/LocalKnowledgeAI-macOS-arm64-v1.1.0-WebService.zip)（仅适合习惯在终端运行 `启动Web服务版.command` + 浏览器使用的极客用户；普通用户直接用 `.dmg` 即可）
+- **macOS 绿色 Web 服务版 (`LocalKnowledgeAI-macOS-arm64-v1.1.1-WebService.zip`)**：[阿里云 OSS 直链](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/LocalKnowledgeAI-macOS-arm64-v1.1.1-WebService.zip)（仅适合习惯在终端运行 `启动Web服务版.command` + 浏览器使用的极客用户；普通用户直接用 `.dmg` 即可）
 - **全平台 SHA-256 校验文件 (`SHA256SUMS.txt`)**：[阿里云 OSS 直链](https://soure.oss-cn-hangzhou.aliyuncs.com/soft/knowledge/SHA256SUMS.txt)
 
 </details>
@@ -42,8 +42,9 @@
 
 ---
 
-### 🆕 v1.1.0 重点更新
+### 🆕 v1.1.1 & v1.1.0 重点更新
 
+- **全新支付宝官方收银直连 & 免粘贴自动激活 (`v1.1.1`)**：升级中心直连支付宝官方收银台（免注册登录，付款 1 秒自动发放授权码），完成付款后切回软件窗口即可自动认领并完成本机离线授权激活，同时支持凭支付宝账单号 24 小时自助找回。
 - **全新支持 macOS（Apple Silicon `arm64`）**：原生 WKWebView 桌面 `.app` + `--web` 纯本地 Web 服务双模式；自动适配原生 Finder 选择知识库目录、原生唤起 Obsidian / Typora / 默认编辑器，数据持久化隔离至 `~/Library/Application Support/LocalKnowledgeAI/`；内置完整 `certifi` CA 根证书链，根治独立包在无 Homebrew 环境下的 HTTPS 校验异常。
 - **Windows 0.1 秒瞬出原生启动卡片 & 关闭秒退锁**：双击后 ~0.12s 居中瞬出主题加载卡片（早于 WebView2 加载），彻底消除冷启动无反馈感；关闭窗口瞬间释放单实例互斥锁，支持秒关秒开一击即启。
 - **按文件增量倒排热更新（提速 175 倍）**：千篇文档单文件修改热更新仅 ~9ms，未变动文件零重解析、零重分词。
